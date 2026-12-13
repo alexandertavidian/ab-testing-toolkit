@@ -1,0 +1,20 @@
+{
+  "peeking": {
+    "naive_fpr_14_looks": 0.2205,
+    "msprt_fpr_14_looks": 0.013,
+    "naive_fpr_1_look": 0.0505
+  },
+  "ratio_coverage": {
+    "naive_coverage": 0.795,
+    "delta_coverage": 0.941,
+    "n_sims": 1000
+  },
+  "planning": {
+    "sd_raw": 80.82540628831194,
+    "sd_cuped": 63.53684883729735,
+    "mean": 42.76534367551746,
+    "n_per_arm": 120000,
+    "n_needed_raw_1pct": 560725,
+    "n_needed_cuped_1pct": 346502
+  }
+}
